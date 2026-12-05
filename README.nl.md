@@ -110,9 +110,7 @@ BiotechProject bouwt aan de toekomst van veerkrachtige digitale gezondheidszorg 
 *Sluit u aan bij de organisaties die wereldwijde rechtvaardigheid in de zorg stimuleren door middel van open-source uitmuntendheid.*
 
 <p align="center">
-  <a href="https://github.com/sponsors/Gitechnolo">
-    <img src="https://img.shields.io/badge/👑_HOOFDPARTNER-GERESERVEERD-D4AF37?style=for-the-badge&labelColor=333333" alt="Hoofdpartner" height="60">
-  </a>
+  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
 </p>
 
 <p align="center">
