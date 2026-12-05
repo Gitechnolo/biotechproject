@@ -109,9 +109,7 @@ BiotechProject está construyendo el futuro de la salud digital resiliente y de 
 *Únete a las organizaciones que impulsan la equidad sanitaria global a través de la excelencia open-source.*
 
 <p align="center">
-  <a href="https://github.com/sponsors/Gitechnolo">
-    <img src="https://img.shields.io/badge/👑_Socio_Fundador-Espacio_Reservado-D4AF37?style=for-the-badge&labelColor=333333" alt="Socio Fundador" height="60">
-  </a>
+  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
 </p>
 
 <p align="center">
