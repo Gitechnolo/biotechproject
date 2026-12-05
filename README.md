@@ -113,9 +113,7 @@ BiotechProject builds resilient, privacy-preserving digital health tools. Your s
 
 <p align="center">
   <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="34">
-  <svg width="180" height="24" viewBox="0 0 180 24" xmlns="http://www.w3.org/2000/svg">
-    <text x="5" y="18" font-family="Arial, sans-serif" font-size="13" fill="#005172">Innovation Together to Impact</text>
-  </svg>
+  <span style="color: #005172; margin-left: 3px;">Innovation Together to Impact</span>
 </p>
 
 <p align="center">
