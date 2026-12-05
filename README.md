@@ -112,8 +112,7 @@ BiotechProject builds resilient, privacy-preserving digital health tools. Your s
 *Join the organizations driving global health equity through open-source excellence.*
 
 <p align="center">
-  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="34">
-  <span style="color: #005172; margin-left: 3px;">Innovation Together to Impact</span>
+  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
 </p>
 
 <p align="center">
