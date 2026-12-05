@@ -113,7 +113,7 @@ BiotechProject builds resilient, privacy-preserving digital health tools. Your s
 
 <p align="center">
   <a href="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp">
-    <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="60">
+    <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="54">
   </a>
 </p>
 <p align="center" style="color: #005172; font-size: 0.8em; margin-top: 8px;">
