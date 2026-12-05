@@ -112,9 +112,7 @@ BiotechProject sviluppa strumenti di sanità digitale resilienti e protettivi pe
 *Unisciti alle organizzazioni che guidano l'equità sanitaria globale attraverso l'eccellenza open-source.*
 
 <p align="center">
-  <a href="https://github.com/sponsors/Gitechnolo">
-    <img src="https://img.shields.io/badge/👑_PARTNER_FONDATORE-SPAZIO_RISERVATO-D4AF37?style=for-the-badge&labelColor=333333" alt="Partner Fondatore" height="60">
-  </a>
+  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
 </p>
 
 <p align="center">
