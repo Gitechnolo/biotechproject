@@ -110,7 +110,9 @@ BiotechProject bouwt aan de toekomst van veerkrachtige digitale gezondheidszorg 
 *Sluit u aan bij de organisaties die wereldwijde rechtvaardigheid in de zorg stimuleren door middel van open-source uitmuntendheid.*
 
 <p align="center">
-  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  <a href="https://www.elis.org" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  </a>
 </p>
 
 <p align="center">
