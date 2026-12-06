@@ -112,7 +112,9 @@ BiotechProject sviluppa strumenti di sanità digitale resilienti e protettivi pe
 *Unisciti alle organizzazioni che guidano l'equità sanitaria globale attraverso l'eccellenza open-source.*
 
 <p align="center">
-  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  <a href="https://www.elis.org" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  </a>
 </p>
 
 <p align="center">
