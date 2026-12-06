@@ -110,9 +110,10 @@ BiotechProject baut die Zukunft einer resilienten digitalen Gesundheit auf klini
 *Schließen Sie sich den Organisationen an, die durch Open-Source-Exzellenz die globale gesundheitliche Chancengleichheit vorantreiben.*
 
 <p align="center">
-  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  <a href="https://www.elis.org" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  </a>
 </p>
-
 <p align="center">
   <a href="https://github.com/sponsors/Gitechnolo">
     <img src="https://img.shields.io/badge/💎_STRATEGISCHER_PARTNER-OFFENER_SLOT-00BCD4?style=for-the-badge&labelColor=333333" alt="Strategischer Partner" height="40">
