@@ -110,7 +110,9 @@ BiotechProject construit l'avenir d'une santé numérique résiliente et de nive
 *Rejoignez les organisations qui stimulent l'équité en santé mondiale grâce à l'excellence de l'open-source.*
 
 <p align="center">
-  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  <a href="https://www.elis.org" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/Elis.webp" alt="Elis" height="53">
+  </a>
 </p>
 
 <p align="center">
