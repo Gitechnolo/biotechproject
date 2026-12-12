@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-12T09:50:25.764Z",
+  "lastUpdated": "2026-12-12T10:34:54.608Z",
   "summary": {
     "totalPages": 26,
     "analyzed": 26,
     "failed": 0,
-    "averagePerformance": 97,
+    "averagePerformance": 96,
     "stressTest": {
       "simulatedUsers": 5000,
       "methodology": "Logarithmic Load Degradation (SRE 2026)",
-      "globalResilienceScore": 88,
+      "globalResilienceScore": 87,
       "status": "STABLE / HIGH_AVAILABILITY"
     }
   },
@@ -18,36 +18,36 @@
       "label": "Homepage",
       "slug": "index",
       "category": "biotecnologie",
-      "performanceScore": 89,
-      "loadTime": 1901,
-      "firstPaint": 1013,
-      "lastAnalyzed": "2026-12-12T09:45:53.282Z",
-      "stressResilienceScore": 81,
-      "previousPerformanceScore": 72
+      "performanceScore": 80,
+      "loadTime": 2270,
+      "firstPaint": 1082,
+      "lastAnalyzed": "2026-12-12T10:30:20.843Z",
+      "stressResilienceScore": 73,
+      "previousPerformanceScore": 89
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Cuore.html",
       "label": "Cuore",
       "slug": "cuore",
       "category": "fisiologia",
-      "performanceScore": 93,
-      "loadTime": 1336,
-      "firstPaint": 1007,
-      "lastAnalyzed": "2026-12-12T09:46:04.755Z",
-      "stressResilienceScore": 85,
-      "previousPerformanceScore": 100
+      "performanceScore": 100,
+      "loadTime": 1933,
+      "firstPaint": 1062,
+      "lastAnalyzed": "2026-12-12T10:30:32.094Z",
+      "stressResilienceScore": 91,
+      "previousPerformanceScore": 93
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Cuore-semplice.html",
       "label": "Cuore (versione semplificata)",
       "slug": "cuore-semplice",
       "category": "accessibilità",
-      "performanceScore": 93,
-      "loadTime": 1262,
-      "firstPaint": 929,
-      "lastAnalyzed": "2026-12-12T09:46:15.959Z",
-      "stressResilienceScore": 85,
-      "previousPerformanceScore": 98
+      "performanceScore": 94,
+      "loadTime": 1715,
+      "firstPaint": 924,
+      "lastAnalyzed": "2026-12-12T10:30:43.681Z",
+      "stressResilienceScore": 86,
+      "previousPerformanceScore": 93
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Apparato_respiratorio.html",
@@ -55,11 +55,11 @@
       "slug": "apparato-respiratorio",
       "category": "fisiologia",
       "performanceScore": 100,
-      "loadTime": 1691,
-      "firstPaint": 988,
-      "lastAnalyzed": "2026-12-12T09:46:27.727Z",
+      "loadTime": 1310,
+      "firstPaint": 983,
+      "lastAnalyzed": "2026-12-12T10:30:55.171Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 93
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Apparato_respiratorio-semplice.html",
@@ -67,11 +67,11 @@
       "slug": "apparato-respiratorio-semplice",
       "category": "accessibilità",
       "performanceScore": 94,
-      "loadTime": 1361,
-      "firstPaint": 786,
-      "lastAnalyzed": "2026-12-12T09:46:38.241Z",
+      "loadTime": 1357,
+      "firstPaint": 780,
+      "lastAnalyzed": "2026-12-12T10:31:05.785Z",
       "stressResilienceScore": 86,
-      "previousPerformanceScore": 96
+      "previousPerformanceScore": 94
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Apparato_digerente.html",
@@ -80,22 +80,22 @@
       "category": "fisiologia",
       "performanceScore": 100,
       "loadTime": 1692,
-      "firstPaint": 974,
-      "lastAnalyzed": "2026-12-12T09:46:48.826Z",
+      "firstPaint": 975,
+      "lastAnalyzed": "2026-12-12T10:31:16.476Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 98
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Apparato_digerente-semplice.html",
       "label": "Apparato digerente (versione semplificata)",
       "slug": "apparato-digerente-semplice",
       "category": "accessibilità",
-      "performanceScore": 96,
-      "loadTime": 1863,
-      "firstPaint": 965,
-      "lastAnalyzed": "2026-12-12T09:46:59.486Z",
-      "stressResilienceScore": 87,
-      "previousPerformanceScore": 93
+      "performanceScore": 91,
+      "loadTime": 2482,
+      "firstPaint": 962,
+      "lastAnalyzed": "2026-12-12T10:31:27.243Z",
+      "stressResilienceScore": 83,
+      "previousPerformanceScore": 96
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Apparato_tegumentario.html",
@@ -103,11 +103,11 @@
       "slug": "apparato-tegumentario",
       "category": "fisiologia",
       "performanceScore": 100,
-      "loadTime": 1707,
-      "firstPaint": 957,
-      "lastAnalyzed": "2026-12-12T09:47:10.584Z",
+      "loadTime": 1706,
+      "firstPaint": 956,
+      "lastAnalyzed": "2026-12-12T10:31:38.462Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 99
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Apparato_tegumentario-semplice.html",
@@ -115,23 +115,23 @@
       "slug": "apparato-tegumentario-semplice",
       "category": "accessibilità",
       "performanceScore": 93,
-      "loadTime": 1409,
-      "firstPaint": 955,
-      "lastAnalyzed": "2026-12-12T09:47:21.724Z",
+      "loadTime": 1407,
+      "firstPaint": 953,
+      "lastAnalyzed": "2026-12-12T10:31:50.087Z",
       "stressResilienceScore": 85,
-      "previousPerformanceScore": 99
+      "previousPerformanceScore": 93
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Sistema_linfatico.html",
       "label": "Sistema linfatico",
       "slug": "sistema-linfatico",
       "category": "fisiologia",
-      "performanceScore": 99,
-      "loadTime": 2017,
-      "firstPaint": 968,
-      "lastAnalyzed": "2026-12-12T09:47:32.517Z",
-      "stressResilienceScore": 90,
-      "previousPerformanceScore": 93
+      "performanceScore": 100,
+      "loadTime": 1696,
+      "firstPaint": 947,
+      "lastAnalyzed": "2026-12-12T10:32:01.480Z",
+      "stressResilienceScore": 91,
+      "previousPerformanceScore": 99
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Sistema_linfatico-semplice.html",
@@ -139,11 +139,11 @@
       "slug": "sistema-linfatico-semplice",
       "category": "accessibilità",
       "performanceScore": 93,
-      "loadTime": 1742,
-      "firstPaint": 926,
-      "lastAnalyzed": "2026-12-12T09:47:43.632Z",
+      "loadTime": 1740,
+      "firstPaint": 922,
+      "lastAnalyzed": "2026-12-12T10:32:12.608Z",
       "stressResilienceScore": 85,
-      "previousPerformanceScore": 94
+      "previousPerformanceScore": 93
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Dermatologia.html",
@@ -151,23 +151,23 @@
       "slug": "dermatologia",
       "category": "fisiologia",
       "performanceScore": 100,
-      "loadTime": 1723,
-      "firstPaint": 963,
-      "lastAnalyzed": "2026-12-12T09:47:54.581Z",
+      "loadTime": 1720,
+      "firstPaint": 970,
+      "lastAnalyzed": "2026-12-12T10:32:23.559Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 93
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Dermatologia-semplice.html",
       "label": "Dermatologia (versione semplificata)",
       "slug": "dermatologia-semplice",
       "category": "accessibilità",
-      "performanceScore": 96,
-      "loadTime": 1418,
-      "firstPaint": 968,
-      "lastAnalyzed": "2026-12-12T09:48:05.704Z",
-      "stressResilienceScore": 87,
-      "previousPerformanceScore": 95
+      "performanceScore": 93,
+      "loadTime": 1709,
+      "firstPaint": 920,
+      "lastAnalyzed": "2026-12-12T10:32:35.108Z",
+      "stressResilienceScore": 85,
+      "previousPerformanceScore": 96
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Cellula.html",
@@ -175,23 +175,23 @@
       "slug": "cellula",
       "category": "fisiologia",
       "performanceScore": 99,
-      "loadTime": 1849,
-      "firstPaint": 1099,
-      "lastAnalyzed": "2026-12-12T09:48:16.280Z",
+      "loadTime": 1854,
+      "firstPaint": 1104,
+      "lastAnalyzed": "2026-12-12T10:32:45.982Z",
       "stressResilienceScore": 90,
-      "previousPerformanceScore": 93
+      "previousPerformanceScore": 99
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Cellula-semplice.html",
       "label": "Cellula (versione semplificata)",
       "slug": "cellula-semplice",
       "category": "accessibilità",
-      "performanceScore": 94,
-      "loadTime": 2381,
-      "firstPaint": 956,
-      "lastAnalyzed": "2026-12-12T09:48:26.536Z",
-      "stressResilienceScore": 86,
-      "previousPerformanceScore": 90
+      "performanceScore": 90,
+      "loadTime": 2713,
+      "firstPaint": 920,
+      "lastAnalyzed": "2026-12-12T10:32:56.415Z",
+      "stressResilienceScore": 82,
+      "previousPerformanceScore": 94
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Capelli.html",
@@ -199,9 +199,9 @@
       "slug": "capelli",
       "category": "fisiologia",
       "performanceScore": 99,
-      "loadTime": 2032,
-      "firstPaint": 1133,
-      "lastAnalyzed": "2026-12-12T09:48:38.663Z",
+      "loadTime": 2036,
+      "firstPaint": 1137,
+      "lastAnalyzed": "2026-12-12T10:33:08.695Z",
       "stressResilienceScore": 90,
       "previousPerformanceScore": 99
     },
@@ -210,12 +210,12 @@
       "label": "Capelli (versione semplificata)",
       "slug": "capelli-semplice",
       "category": "accessibilità",
-      "performanceScore": 93,
-      "loadTime": 2257,
-      "firstPaint": 923,
-      "lastAnalyzed": "2026-12-12T09:48:49.707Z",
-      "stressResilienceScore": 85,
-      "previousPerformanceScore": 98
+      "performanceScore": 94,
+      "loadTime": 1437,
+      "firstPaint": 919,
+      "lastAnalyzed": "2026-12-12T10:33:20.169Z",
+      "stressResilienceScore": 86,
+      "previousPerformanceScore": 93
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Staff.html",
@@ -223,9 +223,9 @@
       "slug": "staff",
       "category": "staff",
       "performanceScore": 100,
-      "loadTime": 895,
-      "firstPaint": 895,
-      "lastAnalyzed": "2026-12-12T09:49:00.696Z",
+      "loadTime": 903,
+      "firstPaint": 903,
+      "lastAnalyzed": "2026-12-12T10:33:30.379Z",
       "stressResilienceScore": 91,
       "previousPerformanceScore": 100
     },
@@ -235,11 +235,11 @@
       "slug": "progetti",
       "category": "altro",
       "performanceScore": 100,
-      "loadTime": 1511,
-      "firstPaint": 808,
-      "lastAnalyzed": "2026-12-12T09:49:11.182Z",
+      "loadTime": 1509,
+      "firstPaint": 807,
+      "lastAnalyzed": "2026-12-12T10:33:40.746Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 98
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/Marketing.html",
@@ -247,11 +247,11 @@
       "slug": "marketing",
       "category": "mercato cibernetica",
       "performanceScore": 100,
-      "loadTime": 1508,
-      "firstPaint": 798,
-      "lastAnalyzed": "2026-12-12T09:49:21.110Z",
+      "loadTime": 1506,
+      "firstPaint": 799,
+      "lastAnalyzed": "2026-12-12T10:33:50.590Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 99
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/O.S_support.html",
@@ -259,9 +259,9 @@
       "slug": "os-support",
       "category": "supporto",
       "performanceScore": 100,
-      "loadTime": 1632,
-      "firstPaint": 840,
-      "lastAnalyzed": "2026-12-12T09:49:30.406Z",
+      "loadTime": 1626,
+      "firstPaint": 835,
+      "lastAnalyzed": "2026-12-12T10:33:59.791Z",
       "stressResilienceScore": 91,
       "previousPerformanceScore": 100
     },
@@ -271,9 +271,9 @@
       "slug": "tablet-forum",
       "category": "forum",
       "performanceScore": 88,
-      "loadTime": 761,
-      "firstPaint": 761,
-      "lastAnalyzed": "2026-12-12T09:49:39.472Z",
+      "loadTime": 756,
+      "firstPaint": 756,
+      "lastAnalyzed": "2026-12-12T10:34:08.720Z",
       "stressResilienceScore": 80,
       "previousPerformanceScore": 88
     },
@@ -283,9 +283,9 @@
       "slug": "specials",
       "category": "cellule staminali robotica",
       "performanceScore": 100,
-      "loadTime": 1765,
-      "firstPaint": 1055,
-      "lastAnalyzed": "2026-12-12T09:49:52.111Z",
+      "loadTime": 1755,
+      "firstPaint": 1054,
+      "lastAnalyzed": "2026-12-12T10:34:20.443Z",
       "stressResilienceScore": 91,
       "previousPerformanceScore": 100
     },
@@ -294,12 +294,12 @@
       "label": "Maturità tecnologica",
       "slug": "tech-maturity",
       "category": "maturità tecnologica",
-      "performanceScore": 99,
-      "loadTime": 1875,
-      "firstPaint": 783,
-      "lastAnalyzed": "2026-12-12T09:50:02.919Z",
-      "stressResilienceScore": 90,
-      "previousPerformanceScore": 93
+      "performanceScore": 84,
+      "loadTime": 2406,
+      "firstPaint": 757,
+      "lastAnalyzed": "2026-12-12T10:34:31.646Z",
+      "stressResilienceScore": 76,
+      "previousPerformanceScore": 99
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/accessibility-it.html",
@@ -307,11 +307,11 @@
       "slug": "accessibility-it",
       "category": "accessibilità",
       "performanceScore": 100,
-      "loadTime": 1679,
-      "firstPaint": 929,
-      "lastAnalyzed": "2026-12-12T09:50:12.828Z",
+      "loadTime": 1675,
+      "firstPaint": 925,
+      "lastAnalyzed": "2026-12-12T10:34:41.726Z",
       "stressResilienceScore": 91,
-      "previousPerformanceScore": 99
+      "previousPerformanceScore": 100
     },
     {
       "url": "https://gitechnolo.github.io/biotechproject/accessibility-en.html",
@@ -319,9 +319,9 @@
       "slug": "accessibility-en",
       "category": "accessibilità",
       "performanceScore": 100,
-      "loadTime": 1826,
-      "firstPaint": 926,
-      "lastAnalyzed": "2026-12-12T09:50:22.748Z",
+      "loadTime": 1824,
+      "firstPaint": 924,
+      "lastAnalyzed": "2026-12-12T10:34:51.547Z",
       "stressResilienceScore": 91,
       "previousPerformanceScore": 100
     }
