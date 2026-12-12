@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- SEO Title & Meta Description -->
   <title>Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti | Biotech Project</title>
-  <meta name="description" content="Compendio accademico avanzato di biologia cellulare, bioenergetica e istologia molecolare: biofisica di membrana, architettura B-DNA e TADs, ciclo cellulare, neurogenesi e organizzazione tissutale.">
+  <meta name="description" content="Compendio accademico avanzato di biologia cellulare, bioenergetica e istologia molecolare: biofisica di membrana, architettura B-DNA e TADs, ciclo cellulare, riprogrammazione epigenetica OSK, neurogenesi e organizzazione tissutale.">
   <!-- Directives for Search Engine Crawlers (Robots) -->
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <!-- Canonical, Alternate & Performance -->
@@ -17,7 +17,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://gitechnolo.github.io/biotechproject/Cellula.html">
   <meta property="og:title" content="Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti | Biotech Project">
-  <meta property="og:description" content="Compendio accademico avanzato: biofisica di membrana, genetica molecolare, ciclo cellulare, termogenesi da UCP-1, neurogenesi ippocampale e organizzazione tissutale.">
+  <meta property="og:description" content="Compendio accademico avanzato: biofisica di membrana, genetica molecolare, ciclo cellulare, riprogrammazione cellulare OSK/ER-100, termogenesi da UCP-1, neurogenesi ippocampale e organizzazione tissutale.">
   <meta property="og:image" content="https://gitechnolo.github.io/biotechproject/Biotech-file/images/biotech-cellula.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -30,14 +30,14 @@
   <meta name="twitter:site" content="@biotechproject">
   <meta name="twitter:url" content="https://gitechnolo.github.io/biotechproject/Cellula.html">
   <meta name="twitter:title" content="Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti | Biotech Project">
-  <meta name="twitter:description" content="Compendio accademico avanzato: biofisica di membrana, genetica molecolare, ciclo cellulare, termogenesi da UCP-1, neurogenesi ippocampale e organizzazione tissutale.">
+  <meta name="twitter:description" content="Compendio accademico avanzato: biofisica di membrana, genetica molecolare, ciclo cellulare, riprogrammazione cellulare OSK/ER-100, termogenesi da UCP-1, neurogenesi ippocampale e organizzazione tissutale.">
   <meta name="twitter:image" content="https://gitechnolo.github.io/biotechproject/Biotech-file/images/biotech-cellula.png">
   <meta name="twitter:image:alt" content="Struttura della cellula ed elementi di istologia molecolare">
   <!-- Metadata Articolo e Autore -->
   <meta name="author" content="Biotech Project Team">
   <meta name="article:author" content="https://www.linkedin.com/in/biotechproject">
   <meta name="article:published_time" content="2025-09-15T08:00:00+02:00">
-  <meta name="article:modified_time" content="2026-11-06T14:55:00+02:00">
+  <meta name="article:modified_time" content="2026-12-12T10:24:00+01:00">
   <!-- Highwire Press / Google Scholar Metadata -->
   <meta name="citation_title" content="Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti">
   <meta name="citation_author" content="Biotech Project Team">
@@ -58,6 +58,8 @@
   <meta name="citation_reference" content="citation_title=Brown and beige fat: development, function and therapeutic potential; citation_author=M. Harms; citation_author=P. Seale; citation_publication_date=2013; citation_journal_title=Nature Medicine; citation_volume=19; citation_issue=10; citation_firstpage=1252; citation_doi=10.1038/nm.3361">
   <meta name="citation_reference" content="citation_title=Genotype-Tissue Expression (GTEx) Portal: Human Tissue Gene Expression Atlas; citation_author=GTEx Consortium; citation_publication_date=2020; citation_journal_title=GTEx Portal">
   <meta name="citation_reference" content="citation_title=The Human Protein Atlas Project; citation_author=Human Protein Atlas; citation_publication_date=2023; citation_publisher=Svenska Stiftelsen för Strategisk Forskning">
+  <meta name="citation_reference" content="citation_title=Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors; citation_author=K. Takahashi; citation_author=S. Yamanaka; citation_publication_date=2006; citation_journal_title=Cell; citation_volume=126; citation_issue=4; citation_firstpage=663; citation_doi=10.1016/j.cell.2006.07.024">
+  <meta name="citation_reference" content="citation_title=Reprogramming to recover youthful epigenetic information and restore vision; citation_author=Y. Lu; citation_publication_date=2020; citation_journal_title=Nature; citation_volume=588; citation_issue=7836; citation_firstpage=124; citation_doi=10.1038/s41586-020-2975-4">
 <link rel="preload" href="https://gitechnolo.github.io/biotechproject/Biotech-file/BiotechResilience.js" as="script">
 <!-- Preload CSS critico -->
 <link id="preload-style" rel="preload" href="https://gitechnolo.github.io/biotechproject/Biotech-file/biotech.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -80,11 +82,13 @@ h1, .modern-logo, .yellowtext[data-lang-key="cellula_subtitle"]{ content-visibil
 .canvas-wrapper{ position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; overflow: hidden}.staff-layout-container{ padding-top: 30px; width: 100%; min-height: 1px}.tech-nav-container {min-height: 56px;}
 .logo-wrapper-cls{ min-height: 215px; display: flex; align-items: center; justify-content: center}
 .modern-logo{ display: block; margin: 15px auto 20px; max-width: 90vw; height: auto; aspect-ratio: 720 / 180; border-radius: 8px; border: 0; opacity: 0.9}.pulse-logo{ opacity: 0.9} 
+.f-sb-cw {display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;}
+.slate-gloss{ color: #94a3b8; font-size: 0.82rem; line-height: 1.4}
 </style>
 <script src="https://gitechnolo.github.io/biotechproject/Biotech-file/BiotechResilience.js" defer></script>
 <script>;!function(e,t){const d=document,f=()=>(n=d.getElementById(e))&&(n.style.opacity="1");var n,c,o;f()||(o=new MutationObserver(((e,t)=>{f()&&(t.disconnect(),clearTimeout(c))})).observe(d.documentElement,{childList:!0,subtree:!0}),c=setTimeout((()=>{f(),o&&o.disconnect()}),t))}("main-content",80);</script>
 <!-- Schema.org structured data (JSON-LD) -->
-<script type="application/ld+json">{ "@context": "https://schema.org", "@graph": [ { "@type": "BreadcrumbList", "@id": "https://gitechnolo.github.io/biotechproject/Cellula.html#breadcrumb", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gitechnolo.github.io/biotechproject/"}, { "@type": "ListItem", "position": 2, "name": "Biologia Cellulare e Istologia Molecolare", "item": "https://gitechnolo.github.io/biotechproject/Cellula.html"} ]}, { "@type": "ScholarlyArticle", "@id": "https://gitechnolo.github.io/biotechproject/Cellula.html#article", "headline": "Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti", "name": "Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti | Biotech Project", "description": "Compendio accademico avanzato di biologia cellulare, bioenergetica e istologia molecolare: biofisica di membrana, architettura del genoma (B-DNA e TADs), spindle assembly checkpoint, DDR, termogenesi non-shivering (UCP-1), neurogenesi adulta ippocampale e conduzione sinaptica.", "url": "https://gitechnolo.github.io/biotechproject/Cellula.html", "mainEntityOfPage": "https://gitechnolo.github.io/biotechproject/Cellula.html", "image": [ { "@type": "ImageObject", "url": "https://gitechnolo.github.io/biotechproject/Biotech-file/images/biotech-cellula.png", "width": 1200, "height": 630, "caption": "Struttura della cellula ed elementi di istologia molecolare"} ], "datePublished": "2025-09-15T08:00:00+02:00", "dateModified": "2026-11-06T14:55:00+02:00", "inLanguage": "it-IT", "availableLanguage": [ { "@type": "Language", "name": "Italian", "alternateName": "it"}, { "@type": "Language", "name": "English", "alternateName": "en"} ], "educationalLevel": "Advanced", "about": [ { "@type": "Thing", "name": "Biologia cellulare", "sameAs": "https://it.wikipedia.org/wiki/Biologia_cellulare"}, { "@type": "Thing", "name": "Istologia molecolare", "sameAs": "https://it.wikipedia.org/wiki/Istologia"}, { "@type": "Thing", "name": "Biofisica di membrana", "sameAs": "https://it.wikipedia.org/wiki/Membrana_cellulare"}, { "@type": "Thing", "name": "Genetica molecolare", "sameAs": "https://it.wikipedia.org/wiki/Genetica_molecolare"}, { "@type": "Thing", "name": "Termogenina", "sameAs": "https://it.wikipedia.org/wiki/Termogenina"}, { "@type": "Thing", "name": "Tessuto nervoso", "sameAs": "https://it.wikipedia.org/wiki/Tessuto_nervoso"}, { "@type": "Thing", "name": "Neurogenesi", "sameAs": "https://it.wikipedia.org/wiki/Neurogenesi"}, { "@type": "Thing", "name": "Sinapsi chimica", "sameAs": "https://it.wikipedia.org/wiki/Sinapsi_chimica"} ], "isAccessibleForFree": true, "accessibilityFeature": [ "alternativeText", "structuralNavigation", "tableOfContents", "readingHelpers" ], "accessibilityControl": [ "fullKeyboardControl", "fullMouseControl" ], "author":{ "@type": "Organization", "name": "Biotech Project Team", "url": "https://gitechnolo.github.io/biotechproject/", "founder":{ "@type": "Person", "name": "Gitechnolo", "jobTitle": "Fondatore & Sviluppatore", "sameAs": [ "https://it.wikipedia.org/wiki/Speciale:Contributi/Gitechnolo", "https://github.com/gitechnolo" ]}}, "publisher":{ "@type": "Organization", "name": "Biotech Project", "logo":{ "@type": "ImageObject", "url": "https://gitechnolo.github.io/biotechproject/Biotech-file/images/logo-biotech.png"}, "sameAs": [ "https://www.linkedin.com/in/biotechproject", "https://github.com/gitechnolo/biotechproject" ]}, "isPartOf":{ "@type": "WebSite", "name": "Biotech Project", "url": "https://gitechnolo.github.io/biotechproject/"}, "hasPart": [ { "@type": "WebPage", "url": "https://gitechnolo.github.io/biotechproject/Cellula-semplice.html", "name": "Versione Semplice: La Cellula per Tutti", "description": "Contenuto semplificato con parole facili, pensato per dislessia e accessibilità cognitiva"} ], "significantLink": [ "https://gitechnolo.github.io/biotechproject/Cellula-semplice.html", "https://doi.org/10.1126/science.175.4023.720", "https://doi.org/10.1016/j.tibs.2012.08.004", "https://doi.org/10.1016/j.cell.2017.02.008", "https://doi.org/10.1038/nature11082", "https://doi.org/10.1021/acs.biochem.5b00712", "https://doi.org/10.1038/nature08984", "https://doi.org/10.1038/nm.3361" ], "citation": [ "Singer, S. J., & Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. Science, 175(4023), 720-731. https://doi.org/10.1126/science.175.4023.720", "Kusumi, A., et al. (2012). Hierarchical architecture of the cell membrane: the 'picket-fence' model. Trends in Biochemical Sciences, 37(11), 509-517. https://doi.org/10.1016/j.tibs.2012.08.004", "Shin, Y., & Brangwynne, C. P. (2017). Liquid-liquid phase separation in biology. Cell, 168(6), 1001-1016. https://doi.org/10.1016/j.cell.2017.02.008", "Dixon, J. R., et al. (2012). Topological domains in mammalian genomes identified by analysis of chromatin interactions. Nature, 485(7398), 376-380. https://doi.org/10.1038/nature11082", "Galupa, R., & Heard, E. (2018). Xist and the order of silencing. Genes & Development, 32(1), 89-100. https://pubmed.ncbi.nlm.nih.gov/29358327/", "Musacchio, A. (2015). The spindle assembly checkpoint in space and time. Biochemistry, 54(37), 5694-5704. https://doi.org/10.1021/acs.biochem.5b00712", "Jackson, S. P., & Bartek, J. (2009). The DNA damage response: ten years after. Nature, 461(7267), 1071-1078. https://doi.org/10.1038/nature08984", "Harms, M., & Seale, P. (2013). Brown and beige fat: development, function and therapeutic potential. Nature Medicine, 19(10), 1252-1263. https://doi.org/10.1038/nm.3361" ]} ]} </script>
+<script type="application/ld+json">{ "@context": "https://schema.org", "@graph": [ { "@type": "BreadcrumbList", "@id": "https://gitechnolo.github.io/biotechproject/Cellula.html#breadcrumb", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gitechnolo.github.io/biotechproject/"}, { "@type": "ListItem", "position": 2, "name": "Biologia Cellulare e Istologia Molecolare", "item": "https://gitechnolo.github.io/biotechproject/Cellula.html"} ]}, { "@type": "ScholarlyArticle", "@id": "https://gitechnolo.github.io/biotechproject/Cellula.html#article", "headline": "Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti", "name": "Biologia Cellulare e Istologia Molecolare: Biomeccanica, Genoma e Tessuti | Biotech Project", "description": "Compendio accademico avanzato di biologia cellulare, bioenergetica e istologia molecolare: biofisica di membrana, architettura del genoma (B-DNA e TADs), spindle assembly checkpoint, DDR, riprogrammazione epigenetica parziale (OSK/ER-100), termogenesi non-shivering (UCP-1), neurogenesi adulta ippocampale e conduzione sinaptica.", "url": "https://gitechnolo.github.io/biotechproject/Cellula.html", "mainEntityOfPage": "https://gitechnolo.github.io/biotechproject/Cellula.html", "image": [ { "@type": "ImageObject", "url": "https://gitechnolo.github.io/biotechproject/Biotech-file/images/biotech-cellula.png", "width": 1200, "height": 630, "caption": "Struttura della cellula ed elementi di istologia molecolare"} ], "datePublished": "2025-09-15T08:00:00+02:00", "dateModified": "2026-12-12T10:24:00+01:00", "inLanguage": "it-IT", "availableLanguage": [ { "@type": "Language", "name": "Italian", "alternateName": "it"}, { "@type": "Language", "name": "English", "alternateName": "en"} ], "educationalLevel": "Advanced", "about": [ { "@type": "Thing", "name": "Biologia cellulare", "sameAs": "https://it.wikipedia.org/wiki/Biologia_cellulare"}, { "@type": "Thing", "name": "Istologia molecolare", "sameAs": "https://it.wikipedia.org/wiki/Istologia"}, { "@type": "Thing", "name": "Biofisica di membrana", "sameAs": "https://it.wikipedia.org/wiki/Membrana_cellulare"}, { "@type": "Thing", "name": "Genetica molecolare", "sameAs": "https://it.wikipedia.org/wiki/Genetica_molecolare"}, { "@type": "Thing", "name": "Riprogrammazione cellulare", "sameAs": "https://it.wikipedia.org/wiki/Cellula_staminale_pluripotente_indotta"}, { "@type": "Thing", "name": "Epigenetica", "sameAs": "https://it.wikipedia.org/wiki/Epigenetica"}, { "@type": "Thing", "name": "Termogenina", "sameAs": "https://it.wikipedia.org/wiki/Termogenina"}, { "@type": "Thing", "name": "Tessuto nervoso", "sameAs": "https://it.wikipedia.org/wiki/Tessuto_nervoso"}, { "@type": "Thing", "name": "Neurogenesi", "sameAs": "https://it.wikipedia.org/wiki/Neurogenesi"}, { "@type": "Thing", "name": "Sinapsi chimica", "sameAs": "https://it.wikipedia.org/wiki/Sinapsi_chimica"} ], "isAccessibleForFree": true, "accessibilityFeature": [ "alternativeText", "structuralNavigation", "tableOfContents", "readingHelpers" ], "accessibilityControl": [ "fullKeyboardControl", "fullMouseControl" ], "author":{ "@type": "Organization", "name": "Biotech Project Team", "url": "https://gitechnolo.github.io/biotechproject/", "founder":{ "@type": "Person", "name": "Gitechnolo", "jobTitle": "Fondatore & Sviluppatore", "sameAs": [ "https://it.wikipedia.org/wiki/Speciale:Contributi/Gitechnolo", "https://github.com/gitechnolo" ]}}, "publisher":{ "@type": "Organization", "name": "Biotech Project", "logo":{ "@type": "ImageObject", "url": "https://gitechnolo.github.io/biotechproject/Biotech-file/images/logo-biotech.png"}, "sameAs": [ "https://www.linkedin.com/in/biotechproject", "https://github.com/gitechnolo/biotechproject" ]}, "isPartOf":{ "@type": "WebSite", "name": "Biotech Project", "url": "https://gitechnolo.github.io/biotechproject/"}, "hasPart": [ { "@type": "WebPage", "url": "https://gitechnolo.github.io/biotechproject/Cellula-semplice.html", "name": "Versione Semplice: La Cellula per Tutti", "description": "Contenuto semplificato con parole facili, pensato per dislessia e accessibilità cognitiva"} ], "significantLink": [ "https://gitechnolo.github.io/biotechproject/Cellula-semplice.html", "https://doi.org/10.1126/science.175.4023.720", "https://doi.org/10.1016/j.tibs.2012.08.004", "https://doi.org/10.1016/j.cell.2017.02.008", "https://doi.org/10.1038/nature11082", "https://doi.org/10.1021/acs.biochem.5b00712", "https://doi.org/10.1038/nature08984", "https://doi.org/10.1038/nm.3361", "https://doi.org/10.1016/j.cell.2006.07.024", "https://doi.org/10.1038/s41586-020-2975-4", "https://www.gtexportal.org/", "https://www.proteinatlas.org/" ], "isBasedOn": [ { "@type": "Dataset", "name": "KEGG Pathway Database - p53 Signaling Pathway (hsa04115)", "creator":{ "@type": "Organization", "name": "Kanehisa Laboratories"}, "datePublished": "2024"}, { "@type": "Dataset", "name": "Human Cell Atlas Data Portal: Single-Cell RNA Sequencing Atlas", "creator":{ "@type": "Organization", "name": "Human Cell Atlas Consortium"}, "datePublished": "2024"}, { "@type": "Dataset", "name": "Genotype-Tissue Expression (GTEx) Portal", "url": "https://www.gtexportal.org/", "creator":{ "@type": "Organization", "name": "GTEx Consortium"}, "datePublished": "2020"}, { "@type": "Dataset", "name": "The Human Protein Atlas Project", "url": "https://www.proteinatlas.org/", "creator":{ "@type": "Organization", "name": "Human Protein Atlas"}, "datePublished": "2023"} ], "citation": [ "Singer, S. J., & Nicolson, G. L. (1972). The fluid mosaic model of the structure of cell membranes. Science, 175(4023), 720-731. https://doi.org/10.1126/science.175.4023.720", "Kusumi, A., et al. (2012). Hierarchical architecture of the cell membrane: the 'picket-fence' model. Trends in Biochemical Sciences, 37(11), 509-517. https://doi.org/10.1016/j.tibs.2012.08.004", "Shin, Y., & Brangwynne, C. P. (2017). Liquid-liquid phase separation in biology. Cell, 168(6), 1001-1016. https://doi.org/10.1016/j.cell.2017.02.008", "Dixon, J. R., et al. (2012). Topological domains in mammalian genomes identified by analysis of chromatin interactions. Nature, 485(7398), 376-380. https://doi.org/10.1038/nature11082", "Galupa, R., & Heard, E. (2018). Xist and the order of silencing. Genes & Development, 32(1), 89-100. https://pubmed.ncbi.nlm.nih.gov/29358327/", "Musacchio, A. (2015). The spindle assembly checkpoint in space and time. Biochemistry, 54(37), 5694-5704. https://doi.org/10.1021/acs.biochem.5b00712", "Jackson, S. P., & Bartek, J. (2009). The DNA damage response: ten years after. Nature, 461(7267), 1071-1078. https://doi.org/10.1038/nature08984", "Harms, M., & Seale, P. (2013). Brown and beige fat: development, function and therapeutic potential. Nature Medicine, 19(10), 1252-1263. https://doi.org/10.1038/nm.3361", "Takahashi, K., & Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. Cell, 126(4), 663-676. https://doi.org/10.1016/j.cell.2006.07.024", "Lu, Y., et al. (2020). Reprogramming to recover youthful epigenetic information and restore vision. Nature, 588(7836), 124-129. https://doi.org/10.1038/s41586-020-2975-4" ]} ]} </script>
 </head>
 <body class="biotechbody" data-modern-menu>
 <!-- Link "Skip to main" salto per tastiera (accessibilità) -->
@@ -1253,6 +1257,144 @@ DESCRIZIONE: Definizione di gene e proteina, dogma centrale (DNA->RNA->Proteina)
   </article>
 </section>
 
+<!-- ==========================================
+  SEZIONE: Riprogrammazione Cellulare e Terapia OSK / ER-100 (cellular_reprogramming_osk_section)
+  DESCRIZIONE: Dalla riprogrammazione completa di Yamanaka alla riprogrammazione epigenetica parziale (OSK), dai modelli animali al trial clinico ER-100 e prospettive terapeutiche.
+  ========================================== -->
+<section class="text text-block mb-15" id="riprogrammazione-cellulare-osk" data-lang-key="cellular_reprogramming_osk_section" aria-labelledby="titolo-riprogrammazione-osk">
+
+ <h2 class="secHeader" id="titolo-riprogrammazione-osk">IL RINVENIMENTO CELLULARE: DA YAMANAKA ALLA CLINICA</h2>
+    
+   <!-- Executive Summary -->
+  <div class="description-block mb-15">
+    <p class="text">
+      <strong>In sintesi:</strong> La <strong class="biotechbold yellowtext">riprogrammazione cellulare</strong> consente di intervenire sull'identità e sull'invecchiamento delle cellule modulando l'espressione genica senza alterare la sequenza del DNA <span class="slate-gloss">(senza modificare le "lettere" del codice genetico, ma cambiando quali istruzioni vengono attivate o spente)</span>. Dal passaggio radicale alle <strong class="biotechbold">cellule staminali pluripotenti indotte (iPSC)</strong> si è arrivati alla <strong class="biotechbold greentext">riprogrammazione epigenetica parziale</strong> con i fattori <strong class="orangetext">OSK</strong>, oggi in fase di valutazione clinica nell'uomo con la terapia <strong class="yellowtext">ER-100</strong> per patologie del nervo ottico.
+    </p>
+  </div>
+
+  <article class="text">
+
+    <!-- SUB-SEZIONE 1: LA SCOPERTA DI YAMANAKA -->
+    <div class="f-sb-cw mb-10">
+      <h3 class="biotechbold">1. IL PUNTO DI PARTENZA: LA SCOPERTA DI YAMANAKA</h3>
+      <a href="#ref-11" class="badge-interactive" aria-label="Riferimento 11 (passa alla bibliografia)">
+        REF #11
+        <span class="sr-only">(passa alla bibliografia - Takahashi &amp; Yamanaka, Cell 2006)</span>
+      </a>
+    </div>
+    <p class="text mb-15">
+      Nel 2006 Shinya Yamanaka (Premio Nobel 2012) ha dimostrato che è possibile convertire cellule adulte già specializzate in <strong class="biotechbold yellowtext">cellule staminali pluripotenti indotte (iPSC)</strong> <span class="slate-gloss">(cellule adulte riportate a uno stato molto simile a quello embrionale, capace di trasformarsi in molti tessuti diversi)</span> introducendo quattro fattori di trascrizione: <strong class="biotechbold">Oct4</strong>, <strong class="biotechbold">Sox2</strong>, <strong class="biotechbold">Klf4</strong> e <strong class="orangetext">c-Myc</strong>.
+    </p>
+    <p class="text mb-25">
+      Questa riprogrammazione completa azzera l'identità cellulare riportando la cellula verso uno stato simil-embrionale. Proprio per questo comporta criticità rilevanti: la cellula perde la propria specializzazione funzionale e l'inclusione di <strong class="orangetext">c-Myc</strong> <span class="slate-gloss">(un gene che stimola fortemente la proliferazione cellulare)</span> introduce un rischio pro-oncogeno, aumentando la probabilità di formazione di tumori.
+    </p>
+
+    <hr class="line" />
+
+    <!-- SUB-SEZIONE 2: RIPROGRAMMAZIONE PARZIALE (OSK) -->
+    <h3 class="biotechbold mb-15">2. LA SVOLTA DI HARVARD: LA RIPROGRAMMAZIONE PARZIALE (OSK)</h3>
+    <p class="text mb-15">
+      Per superare il rischio di perdita d'identità e l'oncogenicità legata a <strong class="orangetext">c-Myc</strong>, un gruppo di ricerca guidato da David Sinclair e Yuancheng Ryan Lu alla Harvard Medical School ha messo a punto la <strong class="biotechbold greentext">riprogrammazione epigenetica parziale</strong> <span class="slate-gloss">(un ringiovanimento dei "marcatori" che regolano l'attività dei geni, senza cancellare ciò che la cellula è diventata)</span>:
+    </p>
+
+    <ul class="mb-25">
+      <li class="mb-15">
+        <strong class="biotechbold yellowtext">Protocollo OSK:</strong> impiega solo tre fattori (<strong class="biotechbold">Oct4</strong>, <strong class="biotechbold">Sox2</strong>, <strong class="biotechbold">Klf4</strong>), escludendo <strong class="orangetext">c-Myc</strong> per ridurre il rischio oncogeno.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold greentext">Finestra temporale controllata:</strong> l'esposizione ai fattori viene limitata a un intervallo definito <span class="slate-gloss">(una fase di circa 13 giorni nei protocolli sperimentali descritti)</span>, sufficiente a resettare i marcatori epigenetici associati all'invecchiamento ma non così prolungata da far perdere alla cellula la propria identità tissutale.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold">Recupero funzionale:</strong> le cellule mantengono la specializzazione d'origine recuperando caratteristiche funzionali più giovani.
+      </li>
+    </ul>
+
+    <hr class="line" />
+
+    <!-- SUB-SEZIONE 3: DAI MODELLI ANIMALI ALLA SPERIMENTAZIONE CLINICA -->
+    <div class="f-sb-cw mb-10">
+      <h3 class="biotechbold">3. DAI MODELLI ANIMALI ALLA SPERIMENTAZIONE CLINICA SULL'UOMO</h3>
+      <a href="#ref-12" class="badge-interactive" aria-label="Riferimento 12 (passa alla bibliografia)">
+        REF #12
+        <span class="sr-only">(passa alla bibliografia - Lu et al., Nature 2020)</span>
+      </a>
+    </div>
+    <p class="text mb-15">
+      Lo sviluppo preclinico e traslazionale ha seguito una progressione graduale:
+    </p>
+
+    <ul class="mb-25">
+      <li class="mb-15">
+        <strong class="biotechbold yellowtext">Modelli murini (2020):</strong> Lu e colleghi hanno somministrato il cocktail <strong class="orangetext">OSK</strong> tramite <strong class="biotechbold">vettore AAV</strong> <span class="slate-gloss">(un virus modificato in laboratorio per trasportare i geni dentro le cellule bersaglio)</span> nell'occhio di topi anziani e di modelli di glaucoma. Gli studi pubblicati su <em>Nature</em> hanno documentato rigenerazione assonale del nervo ottico, incremento dell'attività elettrica neuronale e recupero della funzione visiva, mentre un trattamento sistemico prolungato per un anno non ha evidenziato effetti collaterali rilevanti.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold greentext">Primati non umani:</strong> successive valutazioni su scimmie hanno ulteriormente saggiato la tollerabilità del protocollo in un organismo filogeneticamente più vicino all'uomo, senza riscontro di neoplasie o tossicità sistemiche maggiori.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold yellowtext">Sperimentazione sull'uomo — ER-100 (2026):</strong> la terapia <strong class="biotechbold">ER-100</strong>, sviluppata da Life Biosciences, ha avviato il primo trial clinico sull'uomo nel giugno 2026 con il trattamento del primo paziente affetto da glaucoma. Il protocollo prevede:
+        <ul class="mb-15">
+          <li class="mb-10">
+            <strong class="biotechbold">Somministrazione intravitreale</strong> <span class="slate-gloss">(iniezione mirata all'interno dell'occhio, vicino alla retina)</span>;
+          </li>
+          <li class="mb-10">
+            <strong class="biotechbold">Veicolazione genica mediante AAV</strong> dei fattori <strong class="orangetext">OSK</strong>;
+          </li>
+          <li class="mb-10">
+            <strong class="biotechbold greentext">Sistema di controllo inducibile</strong> <span class="slate-gloss">("interruttore genetico")</span> attivabile tramite somministrazione di un antibiotico per regolare o arrestare l'espressione genica;
+          </li>
+          <li class="mb-10">
+            <strong class="biotechbold">Monitoraggio a lungo termine</strong> con <em>follow-up</em> di almeno cinque anni per valutare sicurezza e durata dell'effetto.
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    <hr class="line" />
+
+    <!-- SUB-SEZIONE 4: PERCHÉ L'OCCHIO COME PRIMO BANCO DI PROVA CLINICO -->
+    <h3 class="biotechbold mb-15">4. PERCHÉ L'OCCHIO COME PRIMO BANCO DI PROVA CLINICO</h3>
+    <p class="text mb-15">
+      La scelta del distretto oculare risponde a criteri sia tecnici sia clinici:
+    </p>
+
+    <ul class="mb-25">
+      <li class="mb-15">
+        <strong class="biotechbold greentext">Accessibilità e minima invasività:</strong> l'iniezione intravitreale è una procedura oftalmica routinaria e ben standardizzata.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold greentext">Misurazione funzionale diretta:</strong> retina e nervo ottico consentono valutazioni oggettive e ripetibili <span class="slate-gloss">(come acuità visiva e risposte elettrofisiologiche)</span>.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold">Contenimento del rischio:</strong> un intervento localizzato riduce l'esposizione sistemica rispetto a una somministrazione generalizzata.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold yellowtext">Rilevanza epidemiologica:</strong> patologie come il <strong class="biotechbold">glaucoma</strong> e la <strong class="orangetext">NAION</strong> <span class="slate-gloss">(neuropatia ottica ischemica anteriore, dovuta a un ridotto apporto di sangue al nervo ottico)</span> rappresentano cause significative di deficit visivo.
+      </li>
+    </ul>
+
+    <hr class="line" />
+
+    <!-- SUB-SEZIONE 5: IMPLICAZIONI PER LA RICERCA E PROSPETTIVE TERAPEUTICHE -->
+    <h3 class="biotechbold mb-15">5. IMPLICAZIONI PER LA RICERCA E PROSPETTIVE TERAPEUTICHE</h3>
+    <p class="text mb-15">
+      Questi risultati rafforzano l'ipotesi che l'invecchiamento cellulare non dipenda unicamente dall'accumulo di mutazioni o danni strutturali, ma anche dalla progressiva perdita di <strong class="biotechbold greentext">informazione epigenetica</strong>. Se la sicurezza e l'efficacia verranno confermate in studi clinici più ampi, la riprogrammazione parziale potrà aprire filoni di ricerca applicata in ambiti oggi complessi:
+    </p>
+
+    <ul class="mb-15">
+      <li class="mb-15">
+        <strong class="biotechbold yellowtext">Malattie neurodegenerative:</strong> modelli animali di Alzheimer e Parkinson hanno mostrato segnali di miglioramento funzionale/cognitivo, da verificare nell'uomo.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold greentext">Lesioni del midollo spinale:</strong> interesse verso la rigenerazione assonale e il recupero funzionale.
+      </li>
+      <li class="mb-15">
+        <strong class="biotechbold">Rigenerazione d'organo:</strong> studi prospettici su tessuti come fegato, pancreas e muscolo scheletrico.
+      </li>
+    </ul>
+
+  </article>
+</section>
+
 <hr class="divider-glow">
 
 <!-- ==========================================
@@ -1282,6 +1424,7 @@ DESCRIZIONE: Definizione di gene e proteina, dogma centrale (DNA->RNA->Proteina)
       <option value="genoma">Genoma e Fase Condensata</option>
       <option value="ddr">DDR e Ciclo Cellulare</option>
       <option value="databases">Database e Atlanti</option>
+      <option value="riprogrammazione">Riprogrammazione &amp; Epigenetica</option>
     </select>
   </div>
 
@@ -1429,8 +1572,34 @@ DESCRIZIONE: Definizione di gene e proteina, dogma centrale (DNA->RNA->Proteina)
             </a>
           </td>
         </tr>
-        <tr id="ref-11" data-topic="databases">
+        <tr id="ref-11" data-topic="riprogrammazione">
           <td><span class="flow-tag tag-common">11</span></td>
+          <td><strong>Takahashi, K., &amp; Yamanaka, S.</strong><br><small class="slate">(2006)</small></td>
+          <td>
+            <div class="flow-title f-85">Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors</div>
+            <div class="flow-desc f-78">Cell, 126(4), 663–676</div>
+          </td>
+          <td>
+            <a href="https://doi.org/10.1016/j.cell.2006.07.024" target="_blank" rel="noopener" class="flow-tag tag-lysis" aria-label="DOI 10.1016/j.cell.2006.07.024 (apre in una nuova scheda)">
+              10.1016/j.cell.2006.07.024
+            </a>
+          </td>
+        </tr>
+        <tr id="ref-12" data-topic="riprogrammazione">
+          <td><span class="flow-tag tag-common">12</span></td>
+          <td><strong>Lu, Y., et al.</strong><br><small class="slate">(2020)</small></td>
+          <td>
+            <div class="flow-title f-85">Reprogramming to recover youthful epigenetic information and restore vision</div>
+            <div class="flow-desc f-78">Nature, 588(7836), 124–129</div>
+          </td>
+          <td>
+            <a href="https://doi.org/10.1038/s41586-020-2975-4" target="_blank" rel="noopener" class="flow-tag tag-lysis" aria-label="DOI 10.1038/s41586-020-2975-4 (apre in una nuova scheda)">
+              10.1038/s41586-020-2975-4
+            </a>
+          </td>
+        </tr>
+        <tr id="ref-13" data-topic="databases">
+          <td><span class="flow-tag tag-common">13</span></td>
           <td><strong>BiotechProject Team</strong><br><small class="slate">(2026)</small></td>
           <td>
             <div class="flow-title f-85">Iniziativa Open Knowledge &amp; Divulgazione Scientifica</div>
