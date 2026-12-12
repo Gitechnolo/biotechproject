@@ -212,6 +212,8 @@ video::cue {color: white; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); backgroun
 .f-85 {font-size: 0.85rem;}
 .f-78 {font-size: 0.78rem;}
 .slate {color: #94a3b8;}
+.slate-gloss{ color: #94a3b8; font-size: 0.82rem; line-height: 1.4}
+.f-sb-cw {display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;}
 .flex-between {display: flex; align-items: center; justify-content: space-between; gap: 8px;}
 .text-neon{ color: #00e676; font-size: 1.1rem; margin-top: 4px; }  
 .divider-glow{ border: 0; height: 1px; background: linear-gradient(to right, transparent, rgba(0, 230, 118, 0.5), transparent); margin: 60px 0}
