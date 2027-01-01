@@ -8,7 +8,7 @@
     "generate": "node generate-performance.js"
   },
   "dependencies": {
-    "lighthouse": "^13.6.0",
+    "lighthouse": "^13.9.1",
     "chrome-launcher": "^0.15.1"
   },
   "engines": {
