@@ -64,6 +64,10 @@ Dove la biotecnologia incontra il codice per costruire strumenti digitali per ri
 >
 > **Stato:** `PRODUCTION_HARDENED` | `v6.4.0-HARDENED` 🟢
 
+<div align="center">
+  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/biotech-architecture-banner.svg" alt="BiotechProject Architecture Overview: WCAG 2.2 AAA, Zero-Framework Vanilla JS, AES-GCM 256, v6.4.0-HARDENED" width="100%" />
+</div>
+
 ---
 
 ## 🌱 Cos'è BiotechProject?
@@ -160,6 +164,10 @@ BiotechProject sviluppa strumenti di sanità digitale resilienti e protettivi pe
 
 ✅ **Design responsive e accessibile**  
 → Funziona su tutti i dispositivi, con forte attenzione a usabilità e conformità WCAG
+
+<div align="center">
+  <img src="https://gitechnolo.github.io/biotechproject/Biotech-file/images/biotech-resilience-flow-v64.svg" alt="BiotechProject Resilience Pipeline: 3G Mobile to Silent Sampling + Smart Promotion to v6.4.0-HARDENED" width="100%" />
+</div>
 
 ---
 
