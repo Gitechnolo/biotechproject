@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">BiotechProject Resilience Flow: 3G Mobile to v6.4.0-HARDENED</title>
+  <desc id="desc">Animated flow showing 3G slow throttling, Silent Sampling and Smart Promotion with 600ms TTFB threshold, and v6.4.0-HARDENED production output.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220" />
+      <stop offset="55%" stop-color="#11243d" />
+      <stop offset="100%" stop-color="#0a2e33" />
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#00e676" />
+    </linearGradient>
+    <path id="mainFlow" d="M 335 162 L 445 162 L 755 162 L 865 162" />
+    <style>
+      .label-title { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-weight: 700; }
+      .label-sub { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+      .node-card { fill: #0f172a; fill-opacity: 0.85; stroke-width: 1.75; }
+      .stage-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: stageGlow 3.6s ease-in-out infinite;
+      }
+      @keyframes stageGlow {
+        0%, 100% { filter: drop-shadow(0 0 0px rgba(0, 230, 118, 0)); }
+        50% { filter: drop-shadow(0 0 10px rgba(0, 230, 118, 0.35)); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .stage-pulse { animation: none; }
+        animate, animateMotion { display: none; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="1200" height="320" rx="16" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#334155" stroke-width="2" />
+
+  
+  <text x="48" y="54" fill="#f8fafc" class="label-title" font-size="26">
+    Resilience Pipeline · ADR-011v6.4-HARDENED
+  </text>
+  <text x="48" y="80" fill="#94a3b8" class="label-sub" font-size="15">
+    iPhone 12 · Simulated 3G Slow (400ms latency) · TTFB threshold: 600ms
+  </text>
+
+  
+  <path d="M 335 162 L 865 162" stroke="#334155" stroke-width="4" stroke-dasharray="8 8" fill="none" />
+  <path d="M 335 162 L 865 162" stroke="url(#flowLine)" stroke-width="3" fill="none" opacity="0.75" />
+
+  
+  <g>
+    <circle r="7" fill="#fbbf24">
+      <animateMotion dur="3.2s" repeatCount="indefinite" keyPoints="0;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1">
+        <mpath href="#mainFlow" />
+      </animateMotion>
+      <animate attributeName="fill" values="#fbbf24;#38bdf8;#00e676" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle r="5" fill="#7dd3fc" opacity="0.85">
+      <animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" keyPoints="0;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1">
+        <mpath href="#mainFlow" />
+      </animateMotion>
+    </circle>
+  </g>
+
+  
+  <g transform="translate(48, 106)">
+    <rect width="287" height="114" rx="12" class="node-card" stroke="#f59e0b" />
+    <text x="18" y="30" fill="#fbbf24" class="label-title" font-size="13">1. INPUT · 3G MOBILE</text>
+    <text x="18" y="58" fill="#f8fafc" class="label-title" font-size="20">Fragile Network</text>
+    <text x="18" y="83" fill="#cbd5e1" class="label-sub" font-size="13">Baseline: CLS ~0.17 · DOM ~2600ms</text>
+    <text x="18" y="102" fill="#94a3b8" class="label-sub" font-size="12">TTFB ~1980ms</text>
+  </g>
+
+  
+  <g transform="translate(445, 102)">
+    <rect width="310" height="122" rx="12" class="node-card" stroke="#38bdf8" />
+    <text x="18" y="30" fill="#38bdf8" class="label-title" font-size="13">2. ENGINE · STATELESS EDGE</text>
+    <text x="18" y="58" fill="#f8fafc" class="label-title" font-size="19">Silent Sampling</text>
+    <text x="18" y="82" fill="#e0f2fe" class="label-title" font-size="15">+ Smart Promotion</text>
+    <rect x="18" y="94" width="132" height="20" rx="6" fill="#0c4a6e" />
+    <text x="26" y="108" fill="#7dd3fc" class="label-sub" font-size="12">Guard: 600ms TTFB</text>
+  </g>
+
+  
+  <g transform="translate(865, 106)" class="stage-pulse">
+    <rect width="287" height="114" rx="12" class="node-card" stroke="#00e676" />
+    <circle cx="262" cy="26" r="6" fill="#00e676">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="18" y="30" fill="#00e676" class="label-title" font-size="13">3. OUTPUT · HARDENED</text>
+    <text x="18" y="58" fill="#f8fafc" class="label-title" font-size="20">v6.4.0-HARDENED</text>
+    <text x="18" y="83" fill="#bbf7d0" class="label-sub" font-size="13">CLS 0.012–0.090 · DOM ~2470ms</text>
+    <text x="18" y="102" fill="#86efac" class="label-sub" font-size="12">TTFB 1941–1965ms · WCAG AAA</text>
+  </g>
+
+  
+  <text x="48" y="276" fill="#94a3b8" class="label-sub" font-size="13">
+    OffscreenCanvas &amp; BiotechCoreWorker · Zero-Framework Vanilla JS · Telemetry: biotech-bench-v6.4.0-hardened-3gslow.json
+  </text>
+  <text x="1152" y="276" text-anchor="end" fill="#00e676" class="label-title" font-size="13">
+    PRODUCTION_HARDENED
+  </text>
+</svg>

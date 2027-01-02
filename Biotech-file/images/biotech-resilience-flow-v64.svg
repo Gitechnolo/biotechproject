@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">BiotechProject Architecture Overview (Animated)</title>
+  <desc id="desc">Animated Stateless Edge and Zero-Framework banner</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#132a4a" />
+      <stop offset="100%" stop-color="#0d3b3a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c853" />
+      <stop offset="100%" stop-color="#00bcd4" />
+    </linearGradient>
+    <style>
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseGlow 3.2s ease-in-out infinite;
+      }
+      .scan {
+        animation: scanBar 4.5s linear infinite;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes scanBar {
+        0% { transform: translateX(-1200px); }
+        100% { transform: translateX(1200px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .scan { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#334155" stroke-width="2" />
+  <rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#accent)" />
+
+  
+  <rect class="scan" x="0" y="0" width="240" height="260" fill="#38bdf8" fill-opacity="0.05" />
+
+  <text x="48" y="68" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="700">
+    BiotechProject
+  </text>
+  <text x="48" y="102" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18">
+    Stateless Edge · Zero-Framework Vanilla JS · Open Digital Lab
+  </text>
+
+  
+  <circle cx="1132" cy="56" r="7" fill="#00e676">
+    <animate attributeName="r" values="6;9;6" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+
+  <g class="pulse" transform="translate(48, 134)">
+    <rect width="260" height="86" rx="10" fill="#0f172a" stroke="#00c853" stroke-width="1.5" />
+    <text x="18" y="34" fill="#00e676" font-family="system-ui, sans-serif" font-size="14" font-weight="700">ACCESSIBILITY</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">WCAG 2.2 AAA</text>
+  </g>
+
+  <g transform="translate(328, 134)">
+    <rect width="260" height="86" rx="10" fill="#0f172a" fill-opacity="0.72" stroke="#00bcd4" stroke-width="1.5" />
+    <text x="18" y="34" fill="#26c6da" font-family="system-ui, sans-serif" font-size="14" font-weight="700">RUNTIME</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">&lt; 20KB · 0ms TBT</text>
+  </g>
+
+  <g transform="translate(608, 134)">
+    <rect width="260" height="86" rx="10" fill="#0f172a" fill-opacity="0.72" stroke="#a855f7" stroke-width="1.5" />
+    <text x="18" y="34" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="14" font-weight="700">PRIVACY</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">AES-GCM 256</text>
+  </g>
+
+  <g transform="translate(888, 134)">
+    <rect width="264" height="86" rx="10" fill="#0f172a" fill-opacity="0.72" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="18" y="34" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">RELEASE</text>
+    <text x="18" y="64" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="22" font-weight="700">v6.4.0-HARDENED</text>
+  </g>
+</svg>
